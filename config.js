@@ -50,10 +50,10 @@ const SITE = {
      box on the website. Want fully custom colours? Open css/styles.css
      and edit the variables at the very top — the README shows you how. */
   theme: {
-    palette: "slate",        // 👉 EDIT — colour: "slate" "forest" "sunset" "violet" "rose" "ocean" "mono"
-    style: "soft",           // 👉 EDIT — the "look": "soft" (rounded, default) or "flat" (squared/editorial)
+    palette: "mono",        // 👉 EDIT — colour: "slate" "forest" "sunset" "violet" "rose" "ocean" "mono"
+    style: "flat",           // 👉 EDIT — the "look": "soft" (rounded, default) or "flat" (squared/editorial)
     defaultMode: "auto",     // "auto" follows the visitor's device · or force "light" / "dark"
-    font: "system",          // "system" (fast, no download) or a Google Font name — see README
+    font: "Inter",          // "system" (fast, no download) or a Google Font name — see README
   },
 
   /* ===================================================================
@@ -110,8 +110,8 @@ const SITE = {
     statusText: "Available for new opportunities",  // 👉 EDIT — e.g. "Based in your city" or "Open to freelance"
     statusOpen: true,                  // true = green dot, false = grey dot
     eyebrow: "Hi, my name is",         // the small line above your name
-    name: "Alex Doe",                  // 👉 EDIT — your full name
-    nameHighlight: "Doe",              // part of your name to underline in the accent colour ("" for none)
+    name: "YE JIAXUN",                  // 👉 EDIT — your full name
+    nameHighlight: "jxjdjj",              // part of your name to underline in the accent colour ("" for none)
     tagline:                           // 👉 EDIT — one or two sentences about you
       "Welcome to my corner of the web. I love creating things, learning new skills, and sharing the work I'm proud of. Have a look around.",
     typewriter: false,                 // OPTIONAL typing animation on the name (off under reduced-motion)
@@ -174,10 +174,10 @@ const SITE = {
     interests: ["Learning", "Travel", "Photography", "Music", "Reading", "Volunteering"], // 👉 EDIT — your tag chips
     // Optional quick facts. Delete a line to hide it, or set quickFacts: [] to hide all.
     quickFacts: [
-      { label: "Location",  value: "Your City, Country" },  // 👉 EDIT
+      { label: "Location",  value: "ZHE JIANG, CHINA" },  // 👉 EDIT
       { label: "Pronouns",  value: "they/them" },           // 👉 EDIT (or delete this line)
-      { label: "Languages", value: "English" },             // 👉 EDIT
-      { label: "Email",     value: "hello@example.com" },   // 👉 EDIT
+      { label: "Languages", value: "Chinese" },             // 👉 EDIT
+      { label: "Email",     value: "17816720076@163.com" },   // 👉 EDIT
     ],
   },
 
